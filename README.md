@@ -1,0 +1,46 @@
+<p align="center">
+  <img src="assets/header.svg" alt="Emir Akıcı" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://akici.is-a.dev"><img src="https://img.shields.io/badge/site-akici.is--a.dev-1a5a40?style=flat-square" alt="Website"></a>
+  <img src="https://komarev.com/ghpvc/?username=akiciemir&style=flat-square&color=1a5a40&label=profile+views" alt="Profile views">
+</p>
+
+Hi, I'm Emir. I'm a student and I make small tools for Windows, mostly in Rust. They live together under the name `aea-win11-tools`.
+
+They share the same dark look, open with a keyboard shortcut and keep their settings in `%USERPROFILE%\.config\aea`.
+
+## Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=windowsterminal&logoColor=white" alt="PowerShell">
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
+</p>
+
+## Projects
+
+| Project | What it does |
+|---|---|
+| [**zest**](https://github.com/akiciemir/zest) | App launcher. Press Win+F, type a name, hit Enter. |
+| [**pixel**](https://github.com/akiciemir/pixel) | Color picker. Grab any color on screen, then build palettes and check contrast. |
+| [**paste**](https://github.com/akiciemir/paste) | Clipboard history. Search, tag and pin what you copy; it stays encrypted on disk. |
+| [**drop**](https://github.com/akiciemir/drop) | File shelf. Park files on the edge of the screen and drag them out when you need them. |
+
+<p align="center">
+  <img src="assets/terminal.svg" alt="Shipped projects and what's next" width="720">
+</p>
+
+## Next up
+
+- **tirkes**: one desktop app to install and run security tools like nmap, sqlmap and hashcat
+- **Peek**: press Space on a file to preview it
+- **Tile**: move and resize windows from the keyboard
+
+More ideas on the list: Cmdr, Flux, Spaces, Desklet, Mute, Notify, Fontly, Sweep, Keyflow and Local.
