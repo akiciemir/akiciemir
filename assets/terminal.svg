@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="272" viewBox="0 0 800 272">
+<style>
+text{white-space:pre;font:15px Consolas,'Cascadia Mono',monospace;fill:#d7e6de}
+.p{fill:#7dd3a0}.m{fill:#6f8179}.y{fill:#e6c07b}
+.l{opacity:0;animation:show 16s steps(1) infinite}
+.l2{animation-delay:1.2s}.l3{animation-delay:1.6s}.l4{animation-delay:2s}.l5{animation-delay:2.4s}
+.l6{animation-delay:4.4s}.l7{animation-delay:4.8s}.l8{animation-delay:5.2s}
+@keyframes show{0%{opacity:1}85%{opacity:1}100%{opacity:0}}
+.type{animation:type 16s steps(24) infinite}
+.t2{animation-delay:3.2s}
+@keyframes type{0%{width:0}6%,100%{width:260px}}
+.cur{fill:#7dd3a0;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.l{opacity:1}}
+</style>
+<defs>
+<clipPath id="c1"><rect class="type" x="44" y="50" width="0" height="24"/></clipPath>
+<clipPath id="c2"><rect class="type t2" x="44" y="146" width="0" height="24"/></clipPath>
+</defs>
+<rect width="800" height="272" rx="14" fill="#0b0d10" stroke="#1f2a24"/>
+<circle cx="24" cy="22" r="6" fill="#ff5f57"/><circle cx="44" cy="22" r="6" fill="#febc2e"/><circle cx="64" cy="22" r="6" fill="#28c840"/>
+<text x="400" y="27" text-anchor="middle" class="m">akiciemir — pwsh</text>
+<text x="24" y="67" class="p">&gt;</text><text x="44" y="67" clip-path="url(#c1)">projects --shipped</text>
+<text x="44" y="94" class="l l2"><tspan class="y">zest  </tspan> app launcher, Win+F     <tspan class="y">pixel </tspan> screen color picker</text>
+<text x="44" y="116" class="l l3"><tspan class="y">paste </tspan> clipboard history       <tspan class="y">drop  </tspan> file shelf</text>
+<text x="44" y="138" class="l l4"><tspan class="y">tile  </tspan> tiling window manager   <tspan class="y">trkit </tspan> Turkish text toolkit</text>
+<text x="24" y="163" class="p">&gt;</text><text x="44" y="163" clip-path="url(#c2)">projects --next</text>
+<text x="44" y="190" class="l l6"><tspan class="y">tirkes</tspan> security tool desk      <tspan class="y">glance</tspan> instant file preview</text>
+<text x="44" y="212" class="l l7"><tspan class="y">cmdr  </tspan> command palette</text>
+<text x="24" y="240" class="p l l8">&gt;</text><rect class="cur" x="44" y="228" width="9" height="16"/>
+</svg>
