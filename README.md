@@ -5,6 +5,8 @@
 <p align="center">
   <a href="https://akici.is-a.dev"><img src="https://img.shields.io/badge/site-akici.is--a.dev-1a5a40?style=flat-square" alt="Website"></a>
   <img src="https://komarev.com/ghpvc/?username=akiciemir&style=flat-square&color=1a5a40&label=profile+views" alt="Profile views">
+  <br>
+  English | <a href="README.tr.md">Türkçe</a>
 </p>
 
 Hi, I'm Emir. I'm a student and I make small tools for Windows, mostly in Rust.
@@ -15,9 +17,10 @@ Hi, I'm Emir. I'm a student and I make small tools for Windows, mostly in Rust.
 <p align="center">
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=windowsterminal&logoColor=white" alt="PowerShell">
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash">
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#">
   <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
   <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript">
