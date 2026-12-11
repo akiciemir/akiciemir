@@ -36,6 +36,7 @@ Merhaba, ben Emir. Öğrenciyim ve Windows için çoğunlukla Rust ile küçük 
 | [**drop**](https://github.com/akiciemir/drop) | Dosya rafı. Dosyaları ekranın kenarına bırak, gerektiğinde sürükleyip al. |
 | [**tile**](https://github.com/akiciemir/tile) | Döşemeli pencere yöneticisi. Otomatik döşeme ya da elle bölgeler, hepsi klavyeden. |
 | [**trkit**](https://github.com/akiciemir/trkit) | Türkçe metin kütüphanesi. Python, Go, Rust, JS, PHP ve Java için doğru büyük/küçük harf, normalleştirme ve slug. |
+| [**keyflow**](https://github.com/akiciemir/keyflow) | Kısayol yöneticisi. Tuşları uygulamalara, dosyalara, klasörlere ve linklere bağla; çakışmaları gösterir. |
 
 <p align="center">
   <img src="assets/terminal.svg" alt="Yayınlanan projeler ve sıradakiler" width="720">
