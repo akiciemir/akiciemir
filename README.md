@@ -37,6 +37,7 @@ Hi, I'm Emir. I'm a student and I make small tools for Windows, mostly in Rust.
 | [**tile**](https://github.com/akiciemir/tile) | Tiling window manager. Auto tiling or manual zones, all from the keyboard. |
 | [**trkit**](https://github.com/akiciemir/trkit) | Turkish text library. Correct casing, normalization and slugs in Python, Go, Rust, JS, PHP and Java. |
 | [**keyflow**](https://github.com/akiciemir/keyflow) | Shortcut manager. Bind keys to apps, files, folders and links, with conflict detection. |
+| [**sweep**](https://github.com/akiciemir/sweep) | Disk space cleanup. See what fills your drive, find large and duplicate files, clean up through the Recycle Bin. |
 
 <p align="center">
   <img src="assets/terminal.svg" alt="Shipped projects and what's next" width="720">

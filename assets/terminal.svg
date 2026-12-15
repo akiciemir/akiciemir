@@ -24,7 +24,7 @@ text{white-space:pre;font:15px Consolas,'Cascadia Mono',monospace;fill:#d7e6de}
 <text x="44" y="94" class="l l2"><tspan class="y">zest  </tspan> app launcher, Win+F     <tspan class="y">pixel </tspan> screen color picker</text>
 <text x="44" y="116" class="l l3"><tspan class="y">paste </tspan> clipboard history       <tspan class="y">drop  </tspan> file shelf</text>
 <text x="44" y="138" class="l l4"><tspan class="y">tile  </tspan> tiling window manager   <tspan class="y">trkit </tspan> Turkish text toolkit</text>
-<text x="44" y="160" class="l l5"><tspan class="y">keyflow</tspan> global shortcuts</text>
+<text x="44" y="160" class="l l5"><tspan class="y">keyflow</tspan> global shortcuts       <tspan class="y">sweep </tspan> disk space cleanup</text>
 <text x="24" y="185" class="p">&gt;</text><text x="44" y="185" clip-path="url(#c2)">projects --next</text>
 <text x="44" y="212" class="l l6"><tspan class="y">tirkes</tspan> security tool desk      <tspan class="y">glance</tspan> instant file preview</text>
 <text x="44" y="234" class="l l7"><tspan class="y">cmdr  </tspan> command palette</text>
