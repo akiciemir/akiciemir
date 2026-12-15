@@ -38,6 +38,7 @@ Hi, I'm Emir. I'm a student and I make small tools for Windows, mostly in Rust.
 | [**trkit**](https://github.com/akiciemir/trkit) | Turkish text library. Correct casing, normalization and slugs in Python, Go, Rust, JS, PHP and Java. |
 | [**keyflow**](https://github.com/akiciemir/keyflow) | Shortcut manager. Bind keys to apps, files, folders and links, with conflict detection. |
 | [**sweep**](https://github.com/akiciemir/sweep) | Disk space cleanup. See what fills your drive, find large and duplicate files, clean up through the Recycle Bin. |
+| [**cmdr**](https://github.com/akiciemir/cmdr) | Terminal shortcuts. Define a command once, use it in PowerShell and CMD, with arguments. |
 
 <p align="center">
   <img src="assets/terminal.svg" alt="Shipped projects and what's next" width="720">
@@ -47,6 +48,5 @@ Hi, I'm Emir. I'm a student and I make small tools for Windows, mostly in Rust.
 
 - **tirkes**: one desktop app to install and run security tools like nmap, sqlmap and hashcat
 - **glance**: press Space on a file to preview it
-- **Cmdr**: a command palette
 
 More ideas on the list...
