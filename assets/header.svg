@@ -33,7 +33,7 @@
 <text class="name" x="80" y="150">Emir Akıcı</text>
 <text class="sub s1" x="84" y="200">Small, fast Windows tools in Rust</text>
 <text class="sub s2" x="84" y="200">zest · pixel · paste · drop · tile · trkit</text>
-<text class="sub s3" x="84" y="200">Next up: tirkes, glance</text>
+<text class="sub s3" x="84" y="200">Next up: desklet, spaces</text>
 <rect class="cur" x="84" y="214" width="14" height="4"/>
 <g class="wave" opacity=".35"><path d="M0 270 Q150 240 300 270 T600 270 T900 270 T1200 270 T1500 270 T1800 270 V300 H0Z" fill="#1a5a40"/></g>
 <g class="wave" opacity=".6" style="animation-duration:6s"><path d="M0 285 Q150 265 300 285 T600 285 T900 285 T1200 285 T1500 285 T1800 285 V300 H0Z" fill="#14503a"/></g>

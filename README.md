@@ -40,6 +40,9 @@ Hi, I'm Emir. I'm a student and I make small tools for Windows, mostly in Rust.
 | [**keyflow**](https://github.com/akiciemir/keyflow) | Shortcut manager. Bind keys to apps, files, folders and links, with conflict detection. |
 | [**sweep**](https://github.com/akiciemir/sweep) | Disk space cleanup. See what fills your drive, find large and duplicate files, clean up through the Recycle Bin. |
 | [**cmdr**](https://github.com/akiciemir/cmdr) | Terminal shortcuts. Define a command once, use it in PowerShell and CMD, with arguments. |
+| [**mute**](https://github.com/akiciemir/mute) | Per-app volume. Set levels and mute apps one by one from the tray, with profiles and rules. |
+| [**fontly**](https://github.com/akiciemir/fontly) | Font manager. Find fonts online, install them in one click and make them the default in your editors and terminal. |
+| [**glance**](https://github.com/akiciemir/glance) | Quick look. Press Space on a file in File Explorer to preview images, text, code, PDFs, audio and video. |
 
 <p align="center">
   <img src="assets/terminal.svg" alt="Shipped projects and what's next" width="720">
@@ -47,7 +50,7 @@ Hi, I'm Emir. I'm a student and I make small tools for Windows, mostly in Rust.
 
 ## Next up
 
-- **tirkes**: one desktop app to install and run security tools like nmap, sqlmap and hashcat
-- **glance**: press Space on a file to preview it
+- **desklet**: desktop widgets you write in Luau, docked to the screen edges
+- **spaces**: Hyprland-style workspaces for Windows, switched with Win+1…9
 
 More ideas on the list...

@@ -39,6 +39,9 @@ Merhaba, ben Emir. Öğrenciyim ve Windows için çoğunlukla Rust ile küçük 
 | [**keyflow**](https://github.com/akiciemir/keyflow) | Kısayol yöneticisi. Tuşları uygulamalara, dosyalara, klasörlere ve linklere bağla; çakışmaları gösterir. |
 | [**sweep**](https://github.com/akiciemir/sweep) | Disk temizliği. Sürücüyü neyin doldurduğunu gör, büyük ve yinelenen dosyaları bul, Geri Dönüşüm Kutusu üzerinden temizle. |
 | [**cmdr**](https://github.com/akiciemir/cmdr) | Terminal kısayolları. Bir komutu bir kez tanımla, PowerShell ve CMD'de argümanlarıyla kullan. |
+| [**mute**](https://github.com/akiciemir/mute) | Uygulama bazlı ses. Tepsiden her uygulamanın sesini ayrı ayarla ve kapat; profiller ve kurallar var. |
+| [**fontly**](https://github.com/akiciemir/fontly) | Font yöneticisi. İnternette font bul, tek tıkla kur, editörlerinde ve terminalinde varsayılan yap. |
+| [**glance**](https://github.com/akiciemir/glance) | Hızlı bakış. Dosya Gezgini'nde bir dosyada Space'e bas; görsel, metin, kod, PDF, ses ve videoyu önizle. |
 
 <p align="center">
   <img src="assets/terminal.svg" alt="Yayınlanan projeler ve sıradakiler" width="720">
@@ -46,7 +49,7 @@ Merhaba, ben Emir. Öğrenciyim ve Windows için çoğunlukla Rust ile küçük 
 
 ## Sırada
 
-- **tirkes**: nmap, sqlmap ve hashcat gibi güvenlik araçlarını kurup çalıştıran tek bir masaüstü uygulaması
-- **glance**: bir dosyada Space'e basıp önizle
+- **desklet**: Luau ile yazılan, ekran kenarlarına yerleşen masaüstü widget'ları
+- **spaces**: Windows için Win+1…9 ile geçilen Hyprland tarzı çalışma alanları
 
 Listede başka fikirler de var...
