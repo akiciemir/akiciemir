@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://akici.is-a.dev"><img src="https://img.shields.io/badge/site-akici.is--a.dev-1a5a40?style=flat-square" alt="Website"></a>
   <img src="https://komarev.com/ghpvc/?username=akiciemir&style=flat-square&color=1a5a40&label=profile+views" alt="Profile views">
+  <img src="https://img.shields.io/badge/status-open%20to%20freelance-1a5a40?style=flat-square" alt="Open to freelance">
   <br>
   English | <a href="README.tr.md">Türkçe</a>
 </p>
