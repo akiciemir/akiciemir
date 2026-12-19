@@ -54,3 +54,13 @@ Hi, I'm Emir. I'm a student and I make small tools for Windows, mostly in Rust.
 - **spaces**: Hyprland-style workspaces for Windows, switched with Win+1…9
 
 More ideas on the list...
+
+## GitHub stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akiciemir&theme=github_dark" alt="Profile details" width="100%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=akiciemir&theme=github_dark" alt="Top languages by repo" width="49%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=akiciemir&theme=github_dark" alt="Top languages by commit" width="49%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=akiciemir&theme=github_dark&utcOffset=3" alt="Commits by hour (UTC+3)" width="49%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=akiciemir&theme=github_dark" alt="GitHub stats" width="49%">
+</p>

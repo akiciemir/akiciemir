@@ -53,3 +53,12 @@ Merhaba, ben Emir. Öğrenciyim ve Windows için çoğunlukla Rust ile küçük 
 - **spaces**: Windows için Win+1…9 ile geçilen Hyprland tarzı çalışma alanları
 
 Listede başka fikirler de var...
+## GitHub istatistikleri
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akiciemir&theme=github_dark" alt="Profil özeti" width="100%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=akiciemir&theme=github_dark" alt="Repolara göre diller" width="49%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=akiciemir&theme=github_dark" alt="Commitlere göre diller" width="49%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=akiciemir&theme=github_dark&utcOffset=3" alt="Saate göre commitler (UTC+3)" width="49%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=akiciemir&theme=github_dark" alt="GitHub istatistikleri" width="49%">
+</p>
