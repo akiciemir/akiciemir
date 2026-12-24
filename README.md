@@ -43,6 +43,12 @@ Hi, I'm Emir. I'm a student and I make small tools for Windows, mostly in Rust.
 | [**mute**](https://github.com/akiciemir/mute) | Per-app volume. Set levels and mute apps one by one from the tray, with profiles and rules. |
 | [**fontly**](https://github.com/akiciemir/fontly) | Font manager. Find fonts online, install them in one click and make them the default in your editors and terminal. |
 | [**glance**](https://github.com/akiciemir/glance) | Quick look. Press Space on a file in File Explorer to preview images, text, code, PDFs, audio and video. |
+| [**desklet**](https://github.com/akiciemir/desklet) | Desktop widgets. Dock them to the screen edges or let them float, and write your own in Luau. |
+| [**spaces**](https://github.com/akiciemir/spaces) | Workspaces. Win+1…9 switches desktops, each with its own wallpaper, widgets and apps. |
+| [**flux**](https://github.com/akiciemir/flux) | Quick settings. Volume, brightness, Wi-Fi, Bluetooth and your own shortcuts in one panel. |
+| [**notify**](https://github.com/akiciemir/notify) | Notification center. Your scripts send notifications; search, filter and keep them. |
+| [**saz**](https://github.com/akiciemir/saz) | Music player. Your music as files you own, with playlists and media keys. |
+| [**lockeroom**](https://github.com/akiciemir/lockeroom) | Password manager. An encrypted vault on your own PC, strong passwords and a quick-fill shortcut. |
 | [**cove**](https://github.com/akiciemir/cove) | File explorer. Browse from the keyboard, preview with Space, lock files with a passphrase and clean the location out of photos. |
 
 <p align="center">
@@ -50,9 +56,6 @@ Hi, I'm Emir. I'm a student and I make small tools for Windows, mostly in Rust.
 </p>
 
 ## Next up
-
-- **desklet**: desktop widgets you write in Luau, docked to the screen edges
-- **spaces**: Hyprland-style workspaces for Windows, switched with Win+1…9
 
 More ideas on the list...
 

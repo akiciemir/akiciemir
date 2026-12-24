@@ -42,6 +42,12 @@ Merhaba, ben Emir. Öğrenciyim ve Windows için çoğunlukla Rust ile küçük 
 | [**mute**](https://github.com/akiciemir/mute) | Uygulama bazlı ses. Tepsiden her uygulamanın sesini ayrı ayarla ve kapat; profiller ve kurallar var. |
 | [**fontly**](https://github.com/akiciemir/fontly) | Font yöneticisi. İnternette font bul, tek tıkla kur, editörlerinde ve terminalinde varsayılan yap. |
 | [**glance**](https://github.com/akiciemir/glance) | Hızlı bakış. Dosya Gezgini'nde bir dosyada Space'e bas; görsel, metin, kod, PDF, ses ve videoyu önizle. |
+| [**desklet**](https://github.com/akiciemir/desklet) | Masaüstü widget'ları. Ekran kenarına yerleştir ya da serbest bırak, kendininkini Luau ile yaz. |
+| [**spaces**](https://github.com/akiciemir/spaces) | Çalışma alanları. Win+1…9 ile geç; her birinin duvar kâğıdı, widget'ları ve uygulamaları ayrı. |
+| [**flux**](https://github.com/akiciemir/flux) | Hızlı ayarlar. Ses, parlaklık, Wi-Fi, Bluetooth ve kendi kısayolların tek panelde. |
+| [**notify**](https://github.com/akiciemir/notify) | Bildirim merkezi. Betiklerin bildirim göndersin; ara, süz, sakla. |
+| [**saz**](https://github.com/akiciemir/saz) | Müzik çalar. Müziğin sana ait dosyalar olarak kalır; çalma listeleri ve medya tuşları var. |
+| [**lockeroom**](https://github.com/akiciemir/lockeroom) | Şifre yöneticisi. Kendi bilgisayarında şifreli kasa, güçlü şifreler ve hızlı doldurma kısayolu. |
 | [**cove**](https://github.com/akiciemir/cove) | Dosya gezgini. Klavyeyle gez, Space ile önizle, dosyaları parolayla kilitle, fotoğraflardaki konumu temizle. |
 
 <p align="center">
@@ -50,10 +56,8 @@ Merhaba, ben Emir. Öğrenciyim ve Windows için çoğunlukla Rust ile küçük 
 
 ## Sırada
 
-- **desklet**: Luau ile yazılan, ekran kenarlarına yerleşen masaüstü widget'ları
-- **spaces**: Windows için Win+1…9 ile geçilen Hyprland tarzı çalışma alanları
-
 Listede başka fikirler de var...
+
 ## GitHub istatistikleri
 
 <p align="center">
