@@ -30,25 +30,61 @@ Merhaba, ben Emir. Öğrenciyim ve Windows için çoğunlukla Rust ile küçük 
 
 | Proje | Ne işe yarar |
 |---|---|
-| [**zest**](https://github.com/akiciemir/zest) | Uygulama başlatıcı. Win+F'ye bas, adını yaz, Enter. |
-| [**pixel**](https://github.com/akiciemir/pixel) | Renk seçici. Ekrandaki herhangi bir rengi al, palet oluştur, kontrastı kontrol et. |
-| [**paste**](https://github.com/akiciemir/paste) | Pano geçmişi. Kopyaladıklarını ara, etiketle ve sabitle; diskte şifreli durur. |
-| [**drop**](https://github.com/akiciemir/drop) | Dosya rafı. Dosyaları ekranın kenarına bırak, gerektiğinde sürükleyip al. |
-| [**tile**](https://github.com/akiciemir/tile) | Döşemeli pencere yöneticisi. Otomatik döşeme ya da elle bölgeler, hepsi klavyeden. |
-| [**trkit**](https://github.com/akiciemir/trkit) | Türkçe metin kütüphanesi. Python, Go, Rust, JS, PHP ve Java için doğru büyük/küçük harf, normalleştirme ve slug. |
-| [**keyflow**](https://github.com/akiciemir/keyflow) | Kısayol yöneticisi. Tuşları uygulamalara, dosyalara, klasörlere ve linklere bağla; çakışmaları gösterir. |
-| [**sweep**](https://github.com/akiciemir/sweep) | Disk temizliği. Sürücüyü neyin doldurduğunu gör, büyük ve yinelenen dosyaları bul, Geri Dönüşüm Kutusu üzerinden temizle. |
-| [**cmdr**](https://github.com/akiciemir/cmdr) | Terminal kısayolları. Bir komutu bir kez tanımla, PowerShell ve CMD'de argümanlarıyla kullan. |
-| [**mute**](https://github.com/akiciemir/mute) | Uygulama bazlı ses. Tepsiden her uygulamanın sesini ayrı ayarla ve kapat; profiller ve kurallar var. |
-| [**fontly**](https://github.com/akiciemir/fontly) | Font yöneticisi. İnternette font bul, tek tıkla kur, editörlerinde ve terminalinde varsayılan yap. |
-| [**glance**](https://github.com/akiciemir/glance) | Hızlı bakış. Dosya Gezgini'nde bir dosyada Space'e bas; görsel, metin, kod, PDF, ses ve videoyu önizle. |
-| [**desklet**](https://github.com/akiciemir/desklet) | Masaüstü widget'ları. Ekran kenarına yerleştir ya da serbest bırak, kendininkini Luau ile yaz. |
-| [**spaces**](https://github.com/akiciemir/spaces) | Çalışma alanları. Win+1…9 ile geç; her birinin duvar kâğıdı, widget'ları ve uygulamaları ayrı. |
-| [**flux**](https://github.com/akiciemir/flux) | Hızlı ayarlar. Ses, parlaklık, Wi-Fi, Bluetooth ve kendi kısayolların tek panelde. |
-| [**notify**](https://github.com/akiciemir/notify) | Bildirim merkezi. Betiklerin bildirim göndersin; ara, süz, sakla. |
 | [**saz**](https://github.com/akiciemir/saz) | Müzik çalar. Müziğin sana ait dosyalar olarak kalır; çalma listeleri ve medya tuşları var. |
-| [**lockeroom**](https://github.com/akiciemir/lockeroom) | Şifre yöneticisi. Kendi bilgisayarında şifreli kasa, güçlü şifreler ve hızlı doldurma kısayolu. |
+| [**trkit**](https://github.com/akiciemir/trkit) | Türkçe metin kütüphanesi. Python, Go, Rust, JS, PHP ve Java için doğru büyük/küçük harf, normalleştirme ve slug. |
+
+### aea-win11-tools
+
+Windows 11 için 17 küçük araç, her biri kendi reposunda. İçindekileri görmek için bir grubu aç.
+
+<details>
+<summary><b>Masaüstü ve pencereler</b>: tile, spaces, desklet, flux, mute, notify</summary>
+
+| Proje | Ne işe yarar |
+|---|---|
+| [**tile**](https://github.com/akiciemir/tile) | Döşemeli pencere yöneticisi. Otomatik döşeme ya da elle bölgeler, hepsi klavyeden. |
+| [**spaces**](https://github.com/akiciemir/spaces) | Çalışma alanları. Win+1…9 ile geç; her birinin duvar kâğıdı, widget'ları ve uygulamaları ayrı. |
+| [**desklet**](https://github.com/akiciemir/desklet) | Masaüstü widget'ları. Ekran kenarına yerleştir ya da serbest bırak, kendininkini Luau ile yaz. |
+| [**flux**](https://github.com/akiciemir/flux) | Hızlı ayarlar. Ses, parlaklık, Wi-Fi, Bluetooth ve kendi kısayolların tek panelde. |
+| [**mute**](https://github.com/akiciemir/mute) | Uygulama bazlı ses. Tepsiden her uygulamanın sesini ayrı ayarla ve kapat; profiller ve kurallar var. |
+| [**notify**](https://github.com/akiciemir/notify) | Bildirim merkezi. Betiklerin bildirim göndersin; ara, süz, sakla. |
+
+</details>
+
+<details>
+<summary><b>Dosyalar</b>: cove, glance, drop, sweep</summary>
+
+| Proje | Ne işe yarar |
+|---|---|
 | [**cove**](https://github.com/akiciemir/cove) | Dosya gezgini. Klavyeyle gez, Space ile önizle, dosyaları parolayla kilitle, fotoğraflardaki konumu temizle. |
+| [**glance**](https://github.com/akiciemir/glance) | Hızlı bakış. Dosya Gezgini'nde bir dosyada Space'e bas; görsel, metin, kod, PDF, ses ve videoyu önizle. |
+| [**drop**](https://github.com/akiciemir/drop) | Dosya rafı. Dosyaları ekranın kenarına bırak, gerektiğinde sürükleyip al. |
+| [**sweep**](https://github.com/akiciemir/sweep) | Disk temizliği. Sürücüyü neyin doldurduğunu gör, büyük ve yinelenen dosyaları bul, Geri Dönüşüm Kutusu üzerinden temizle. |
+
+</details>
+
+<details>
+<summary><b>Başlatma ve kısayollar</b>: zest, keyflow, cmdr, paste</summary>
+
+| Proje | Ne işe yarar |
+|---|---|
+| [**zest**](https://github.com/akiciemir/zest) | Uygulama başlatıcı. Win+F'ye bas, adını yaz, Enter. |
+| [**keyflow**](https://github.com/akiciemir/keyflow) | Kısayol yöneticisi. Tuşları uygulamalara, dosyalara, klasörlere ve linklere bağla; çakışmaları gösterir. |
+| [**cmdr**](https://github.com/akiciemir/cmdr) | Terminal kısayolları. Bir komutu bir kez tanımla, PowerShell ve CMD'de argümanlarıyla kullan. |
+| [**paste**](https://github.com/akiciemir/paste) | Pano geçmişi. Kopyaladıklarını ara, etiketle ve sabitle; diskte şifreli durur. |
+
+</details>
+
+<details>
+<summary><b>Diğer araçlar</b>: pixel, fontly, lockeroom</summary>
+
+| Proje | Ne işe yarar |
+|---|---|
+| [**pixel**](https://github.com/akiciemir/pixel) | Renk seçici. Ekrandaki herhangi bir rengi al, palet oluştur, kontrastı kontrol et. |
+| [**fontly**](https://github.com/akiciemir/fontly) | Font yöneticisi. İnternette font bul, tek tıkla kur, editörlerinde ve terminalinde varsayılan yap. |
+| [**lockeroom**](https://github.com/akiciemir/lockeroom) | Şifre yöneticisi. Kendi bilgisayarında şifreli kasa, güçlü şifreler ve hızlı doldurma kısayolu. |
+
+</details>
 
 <p align="center">
   <img src="assets/terminal.svg" alt="Yayınlanan projeler ve sıradakiler" width="720">

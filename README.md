@@ -31,25 +31,61 @@ Hi, I'm Emir. I'm a student and I make small tools for Windows, mostly in Rust.
 
 | Project | What it does |
 |---|---|
-| [**zest**](https://github.com/akiciemir/zest) | App launcher. Press Win+F, type a name, hit Enter. |
-| [**pixel**](https://github.com/akiciemir/pixel) | Color picker. Grab any color on screen, then build palettes and check contrast. |
-| [**paste**](https://github.com/akiciemir/paste) | Clipboard history. Search, tag and pin what you copy; it stays encrypted on disk. |
-| [**drop**](https://github.com/akiciemir/drop) | File shelf. Park files on the edge of the screen and drag them out when you need them. |
-| [**tile**](https://github.com/akiciemir/tile) | Tiling window manager. Auto tiling or manual zones, all from the keyboard. |
-| [**trkit**](https://github.com/akiciemir/trkit) | Turkish text library. Correct casing, normalization and slugs in Python, Go, Rust, JS, PHP and Java. |
-| [**keyflow**](https://github.com/akiciemir/keyflow) | Shortcut manager. Bind keys to apps, files, folders and links, with conflict detection. |
-| [**sweep**](https://github.com/akiciemir/sweep) | Disk space cleanup. See what fills your drive, find large and duplicate files, clean up through the Recycle Bin. |
-| [**cmdr**](https://github.com/akiciemir/cmdr) | Terminal shortcuts. Define a command once, use it in PowerShell and CMD, with arguments. |
-| [**mute**](https://github.com/akiciemir/mute) | Per-app volume. Set levels and mute apps one by one from the tray, with profiles and rules. |
-| [**fontly**](https://github.com/akiciemir/fontly) | Font manager. Find fonts online, install them in one click and make them the default in your editors and terminal. |
-| [**glance**](https://github.com/akiciemir/glance) | Quick look. Press Space on a file in File Explorer to preview images, text, code, PDFs, audio and video. |
-| [**desklet**](https://github.com/akiciemir/desklet) | Desktop widgets. Dock them to the screen edges or let them float, and write your own in Luau. |
-| [**spaces**](https://github.com/akiciemir/spaces) | Workspaces. Win+1…9 switches desktops, each with its own wallpaper, widgets and apps. |
-| [**flux**](https://github.com/akiciemir/flux) | Quick settings. Volume, brightness, Wi-Fi, Bluetooth and your own shortcuts in one panel. |
-| [**notify**](https://github.com/akiciemir/notify) | Notification center. Your scripts send notifications; search, filter and keep them. |
 | [**saz**](https://github.com/akiciemir/saz) | Music player. Your music as files you own, with playlists and media keys. |
-| [**lockeroom**](https://github.com/akiciemir/lockeroom) | Password manager. An encrypted vault on your own PC, strong passwords and a quick-fill shortcut. |
+| [**trkit**](https://github.com/akiciemir/trkit) | Turkish text library. Correct casing, normalization and slugs in Python, Go, Rust, JS, PHP and Java. |
+
+### aea-win11-tools
+
+17 small tools for Windows 11, each in its own repo. Open a group to see what's inside.
+
+<details>
+<summary><b>Desktop and windows</b>: tile, spaces, desklet, flux, mute, notify</summary>
+
+| Project | What it does |
+|---|---|
+| [**tile**](https://github.com/akiciemir/tile) | Tiling window manager. Auto tiling or manual zones, all from the keyboard. |
+| [**spaces**](https://github.com/akiciemir/spaces) | Workspaces. Win+1…9 switches desktops, each with its own wallpaper, widgets and apps. |
+| [**desklet**](https://github.com/akiciemir/desklet) | Desktop widgets. Dock them to the screen edges or let them float, and write your own in Luau. |
+| [**flux**](https://github.com/akiciemir/flux) | Quick settings. Volume, brightness, Wi-Fi, Bluetooth and your own shortcuts in one panel. |
+| [**mute**](https://github.com/akiciemir/mute) | Per-app volume. Set levels and mute apps one by one from the tray, with profiles and rules. |
+| [**notify**](https://github.com/akiciemir/notify) | Notification center. Your scripts send notifications; search, filter and keep them. |
+
+</details>
+
+<details>
+<summary><b>Files</b>: cove, glance, drop, sweep</summary>
+
+| Project | What it does |
+|---|---|
 | [**cove**](https://github.com/akiciemir/cove) | File explorer. Browse from the keyboard, preview with Space, lock files with a passphrase and clean the location out of photos. |
+| [**glance**](https://github.com/akiciemir/glance) | Quick look. Press Space on a file in File Explorer to preview images, text, code, PDFs, audio and video. |
+| [**drop**](https://github.com/akiciemir/drop) | File shelf. Park files on the edge of the screen and drag them out when you need them. |
+| [**sweep**](https://github.com/akiciemir/sweep) | Disk space cleanup. See what fills your drive, find large and duplicate files, clean up through the Recycle Bin. |
+
+</details>
+
+<details>
+<summary><b>Launching and shortcuts</b>: zest, keyflow, cmdr, paste</summary>
+
+| Project | What it does |
+|---|---|
+| [**zest**](https://github.com/akiciemir/zest) | App launcher. Press Win+F, type a name, hit Enter. |
+| [**keyflow**](https://github.com/akiciemir/keyflow) | Shortcut manager. Bind keys to apps, files, folders and links, with conflict detection. |
+| [**cmdr**](https://github.com/akiciemir/cmdr) | Terminal shortcuts. Define a command once, use it in PowerShell and CMD, with arguments. |
+| [**paste**](https://github.com/akiciemir/paste) | Clipboard history. Search, tag and pin what you copy; it stays encrypted on disk. |
+
+</details>
+
+<details>
+<summary><b>More tools</b>: pixel, fontly, lockeroom</summary>
+
+| Project | What it does |
+|---|---|
+| [**pixel**](https://github.com/akiciemir/pixel) | Color picker. Grab any color on screen, then build palettes and check contrast. |
+| [**fontly**](https://github.com/akiciemir/fontly) | Font manager. Find fonts online, install them in one click and make them the default in your editors and terminal. |
+| [**lockeroom**](https://github.com/akiciemir/lockeroom) | Password manager. An encrypted vault on your own PC, strong passwords and a quick-fill shortcut. |
+
+</details>
 
 <p align="center">
   <img src="assets/terminal.svg" alt="Shipped projects and what's next" width="720">
