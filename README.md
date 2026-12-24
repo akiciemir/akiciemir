@@ -43,6 +43,7 @@ Hi, I'm Emir. I'm a student and I make small tools for Windows, mostly in Rust.
 | [**mute**](https://github.com/akiciemir/mute) | Per-app volume. Set levels and mute apps one by one from the tray, with profiles and rules. |
 | [**fontly**](https://github.com/akiciemir/fontly) | Font manager. Find fonts online, install them in one click and make them the default in your editors and terminal. |
 | [**glance**](https://github.com/akiciemir/glance) | Quick look. Press Space on a file in File Explorer to preview images, text, code, PDFs, audio and video. |
+| [**cove**](https://github.com/akiciemir/cove) | File explorer. Browse from the keyboard, preview with Space, lock files with a passphrase and clean the location out of photos. |
 
 <p align="center">
   <img src="assets/terminal.svg" alt="Shipped projects and what's next" width="720">

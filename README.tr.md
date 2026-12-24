@@ -42,6 +42,7 @@ Merhaba, ben Emir. Öğrenciyim ve Windows için çoğunlukla Rust ile küçük 
 | [**mute**](https://github.com/akiciemir/mute) | Uygulama bazlı ses. Tepsiden her uygulamanın sesini ayrı ayarla ve kapat; profiller ve kurallar var. |
 | [**fontly**](https://github.com/akiciemir/fontly) | Font yöneticisi. İnternette font bul, tek tıkla kur, editörlerinde ve terminalinde varsayılan yap. |
 | [**glance**](https://github.com/akiciemir/glance) | Hızlı bakış. Dosya Gezgini'nde bir dosyada Space'e bas; görsel, metin, kod, PDF, ses ve videoyu önizle. |
+| [**cove**](https://github.com/akiciemir/cove) | Dosya gezgini. Klavyeyle gez, Space ile önizle, dosyaları parolayla kilitle, fotoğraflardaki konumu temizle. |
 
 <p align="center">
   <img src="assets/terminal.svg" alt="Yayınlanan projeler ve sıradakiler" width="720">
