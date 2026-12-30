@@ -21,11 +21,11 @@ text{white-space:pre;font:15px Consolas,'Cascadia Mono',monospace;fill:#d7e6de}
 <circle cx="24" cy="22" r="6" fill="#ff5f57"/><circle cx="44" cy="22" r="6" fill="#febc2e"/><circle cx="64" cy="22" r="6" fill="#28c840"/>
 <text x="400" y="27" text-anchor="middle" class="m">akiciemir — pwsh</text>
 <text x="24" y="67" class="p">&gt;</text><text x="44" y="67" clip-path="url(#c1)">projects --shipped</text>
-<text x="44" y="94" class="l l2"><tspan class="y">saz         </tspan> music player</text>
-<text x="44" y="116" class="l l3"><tspan class="y">birdnest    </tspan> encrypted messenger, no server</text>
-<text x="44" y="138" class="l l4"><tspan class="y">zest        </tspan> app launcher, Win+F</text>
-<text x="44" y="160" class="l l5"><tspan class="y">trkit       </tspan> Turkish text toolkit</text>
-<text x="44" y="182" class="l l5"><tspan class="y">badapple-win</tspan> Bad Apple!! in the terminal</text>
+<text x="44" y="94" class="l l2"><tspan class="y">birdnest     </tspan> encrypted messenger, no server</text>
+<text x="44" y="116" class="l l3"><tspan class="y">zest         </tspan> app launcher, Win+F</text>
+<text x="44" y="138" class="l l4"><tspan class="y">trkit        </tspan> Turkish text toolkit</text>
+<text x="44" y="160" class="l l5"><tspan class="y">useit        </tspan> the right skill for coding agents</text>
+<text x="44" y="182" class="l l5"><tspan class="y">useit-library</tspan> 10,000 agent skills by topic</text>
 <text x="24" y="207" class="p">&gt;</text><text x="44" y="207" clip-path="url(#c2)">projects --next</text>
 <text x="44" y="234" class="l l6 m">more ideas on the list...</text>
 <text x="24" y="262" class="p l l8">&gt;</text><rect class="cur" x="44" y="250" width="9" height="16"/>

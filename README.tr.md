@@ -29,11 +29,11 @@ Merhaba, ben Emir. Öğrenciyim ve Windows için çoğunlukla Rust ile yazılım
 
 | Proje | Ne işe yarar |
 |---|---|
-| [**saz**](https://github.com/akiciemir/saz) | Windows için müzik çalar. Müziğin sana ait dosyalar olarak kalır; çalma listeleri ve medya tuşları var. |
 | [**birdnest**](https://github.com/akiciemir/birdnest) | Windows için şifreli mesajlaşma. Sunucu yok, telefon numarası yok; aynı ağda ya da Tor üzerinden çalışır. |
 | [**zest**](https://github.com/akiciemir/zest) | Windows için uygulama başlatıcı. Win+F'ye bas, adını yaz, Enter. |
 | [**trkit**](https://github.com/akiciemir/trkit) | Türkçe metin kütüphanesi. Python, Go, Rust, JS, PHP ve Java için doğru büyük/küçük harf, normalleştirme ve slug. |
-| [**badapple-win**](https://github.com/akiciemir/badapple-win) | Windows terminalinde ASCII sanatıyla Bad Apple!! |
+| [**useit**](https://github.com/akiciemir/useit) | Kodlama ajanlarının dosyaları düzenlemeden önce doğru skill'i bulup kullanmasını sağlar. |
+| [**useit-library**](https://github.com/akiciemir/useit-library) | Konularına göre ayrılmış 10.000 ajan skill'i, lisansları ve kaynaklarıyla. |
 
 Şu an ortalığı topluyorum, bu yüzden küçük Windows araçlarımın bir kısmı bir süre yayında değil.
 

@@ -30,11 +30,11 @@ Hi, I'm Emir. I'm a student and I make software for Windows, mostly in Rust. It 
 
 | Project | What it does |
 |---|---|
-| [**saz**](https://github.com/akiciemir/saz) | Music player for Windows. Your music as files you own, with playlists and media keys. |
 | [**birdnest**](https://github.com/akiciemir/birdnest) | Encrypted messenger for Windows. No server, no phone number; it works on the same network or over Tor. |
 | [**zest**](https://github.com/akiciemir/zest) | App launcher for Windows. Press Win+F, type a name, hit Enter. |
 | [**trkit**](https://github.com/akiciemir/trkit) | Turkish text library. Correct casing, normalization and slugs in Python, Go, Rust, JS, PHP and Java. |
-| [**badapple-win**](https://github.com/akiciemir/badapple-win) | Bad Apple!! as ASCII art in your Windows terminal. |
+| [**useit**](https://github.com/akiciemir/useit) | Makes coding agents look up and use the right skill before they edit files. |
+| [**useit-library**](https://github.com/akiciemir/useit-library) | 10,000 agent skills sorted by topic, with their licenses and sources. |
 
 I'm tidying things up at the moment, so some of my smaller Windows tools are offline for a while.
 
