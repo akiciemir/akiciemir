@@ -33,7 +33,7 @@ Merhaba, ben Emir. Öğrenciyim ve Windows için çoğunlukla Rust ile yazılım
 | [**zest**](https://github.com/akiciemir/zest) | Windows için uygulama başlatıcı. Win+F'ye bas, adını yaz, Enter. |
 | [**trkit**](https://github.com/akiciemir/trkit) | Türkçe metin kütüphanesi. Python, Go, Rust, JS, PHP ve Java için doğru büyük/küçük harf, normalleştirme ve slug. |
 | [**useit**](https://github.com/akiciemir/useit) | Kodlama ajanlarının dosyaları düzenlemeden önce doğru skill'i bulup kullanmasını sağlar. |
-| [**useit-library**](https://github.com/akiciemir/useit-library) | Konularına göre ayrılmış 10.000 ajan skill'i, lisansları ve kaynaklarıyla. |
+| [**useit-library**](https://github.com/akiciemir/useit/tree/main/lib) | Konularına göre ayrılmış 10.000 ajan skill'i, lisansları ve kaynaklarıyla. |
 
 Şu an ortalığı topluyorum, bu yüzden küçük Windows araçlarımın bir kısmı bir süre yayında değil.
 

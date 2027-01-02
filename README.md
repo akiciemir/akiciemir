@@ -34,7 +34,7 @@ Hi, I'm Emir. I'm a student and I make software for Windows, mostly in Rust. It 
 | [**zest**](https://github.com/akiciemir/zest) | App launcher for Windows. Press Win+F, type a name, hit Enter. |
 | [**trkit**](https://github.com/akiciemir/trkit) | Turkish text library. Correct casing, normalization and slugs in Python, Go, Rust, JS, PHP and Java. |
 | [**useit**](https://github.com/akiciemir/useit) | Makes coding agents look up and use the right skill before they edit files. |
-| [**useit-library**](https://github.com/akiciemir/useit-library) | 10,000 agent skills sorted by topic, with their licenses and sources. |
+| [**useit-library**](https://github.com/akiciemir/useit/tree/main/lib) | 10,000 agent skills sorted by topic, with their licenses and sources. |
 
 I'm tidying things up at the moment, so some of my smaller Windows tools are offline for a while.
 
